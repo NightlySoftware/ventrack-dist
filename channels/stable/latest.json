@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "notes": "",
+  "pub_date": "2026-12-05T01:29:12.642Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTjVDYXlJN21qTC9IQXVHbXlxTXJhQ1o2L3JFMGlRZ2lySWVxSVRMR3dCQVZNWVh4ejBnSndySmtUNzJpbmErT1pnQWVpbUlFNFpCNVUvSUtzUlU3ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0MTQ5CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4wX3g2NC1zZXR1cC5leGUKSk9rOG5FQVc5UytlOXhoN0p2ZWc1SW1pRE5KTnpOZ2hDcEhzOGxoWUxoQXpGMXV2MTZ4bW56R3hmY3VBejBMbUdhZCs3MEFPTlBQK0NaM09ON2VrQUE9PQo=",
+      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.0/Ventrack.POS_0.2.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTjVDYXlJN21qTC9IQXVHbXlxTXJhQ1o2L3JFMGlRZ2lySWVxSVRMR3dCQVZNWVh4ejBnSndySmtUNzJpbmErT1pnQWVpbUlFNFpCNVUvSUtzUlU3ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0MTQ5CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4wX3g2NC1zZXR1cC5leGUKSk9rOG5FQVc5UytlOXhoN0p2ZWc1SW1pRE5KTnpOZ2hDcEhzOGxoWUxoQXpGMXV2MTZ4bW56R3hmY3VBejBMbUdhZCs3MEFPTlBQK0NaM09ON2VrQUE9PQo=",
+      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.0/Ventrack.POS_0.2.0_x64-setup.exe"
+    }
+  },
+  "ventrack": {
+    "channel": "stable",
+    "sourceSha": "bd7bcec1f305a43c943c6189d7e55a38b76b5255",
+    "rollout": {
+      "percent": 100,
+      "stores": []
+    }
+  }
+}
