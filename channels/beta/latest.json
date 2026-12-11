@@ -1,20 +1,20 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "notes": "",
-  "pub_date": "2026-12-05T01:29:12.642Z",
+  "pub_date": "2026-12-11T22:16:27.690Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTjVDYXlJN21qTC9IQXVHbXlxTXJhQ1o2L3JFMGlRZ2lySWVxSVRMR3dCQVZNWVh4ejBnSndySmtUNzJpbmErT1pnQWVpbUlFNFpCNVUvSUtzUlU3ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0MTQ5CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4wX3g2NC1zZXR1cC5leGUKSk9rOG5FQVc5UytlOXhoN0p2ZWc1SW1pRE5KTnpOZ2hDcEhzOGxoWUxoQXpGMXV2MTZ4bW56R3hmY3VBejBMbUdhZCs3MEFPTlBQK0NaM09ON2VrQUE9PQo=",
-      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.0/Ventrack.POS_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTndFVmtZemxUSkcvdDBrSXR1d1N2RVRtZGlheEZ4Z24xc09IU0dDUWZxWFMvRUgraTJkUHB1ekp2STJnRmdyTVlsYTRMSkxnamdZdDNxNy9OcXZsdVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3Mzg0CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4xX3g2NC1zZXR1cC5leGUKMSt4RHdKc0JFT2ZBVTlrU0REZEFmUEF6Wnl5ZnlGOFZZelJYSHFsSFdrTmhUOXg2b2Q4UEtWMzVEWWczSWVsSUwzcDJQVU81eGEvTjNaL2swNFZVQWc9PQo=",
+      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.1/Ventrack.POS_0.2.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTjVDYXlJN21qTC9IQXVHbXlxTXJhQ1o2L3JFMGlRZ2lySWVxSVRMR3dCQVZNWVh4ejBnSndySmtUNzJpbmErT1pnQWVpbUlFNFpCNVUvSUtzUlU3ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0MTQ5CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4wX3g2NC1zZXR1cC5leGUKSk9rOG5FQVc5UytlOXhoN0p2ZWc1SW1pRE5KTnpOZ2hDcEhzOGxoWUxoQXpGMXV2MTZ4bW56R3hmY3VBejBMbUdhZCs3MEFPTlBQK0NaM09ON2VrQUE9PQo=",
-      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.0/Ventrack.POS_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeUplcTVwdzByTndFVmtZemxUSkcvdDBrSXR1d1N2RVRtZGlheEZ4Z24xc09IU0dDUWZxWFMvRUgraTJkUHB1ekp2STJnRmdyTVlsYTRMSkxnamdZdDNxNy9OcXZsdVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3Mzg0CWZpbGU6VmVudHJhY2sgUE9TXzAuMi4xX3g2NC1zZXR1cC5leGUKMSt4RHdKc0JFT2ZBVTlrU0REZEFmUEF6Wnl5ZnlGOFZZelJYSHFsSFdrTmhUOXg2b2Q4UEtWMzVEWWczSWVsSUwzcDJQVU81eGEvTjNaL2swNFZVQWc9PQo=",
+      "url": "https://github.com/NightlySoftware/ventrack-dist/releases/download/v0.2.1/Ventrack.POS_0.2.1_x64-setup.exe"
     }
   },
   "ventrack": {
     "channel": "stable",
-    "sourceSha": "bd7bcec1f305a43c943c6189d7e55a38b76b5255",
+    "sourceSha": "38353bf2a88f11bdb972e897e608e623ebca591f",
     "rollout": {
       "percent": 100,
       "stores": []
